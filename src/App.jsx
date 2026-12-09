@@ -24,6 +24,7 @@ function App() {
             <Route path="/products/:id" element={<Product />} />
             <Route path="/products/:id/info" element={<Info />} />
             <Route path="/search" element={<Search />} />
+            <Route path="/company" element={<Navigate to="/about" />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
